@@ -1,0 +1,32 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Tt]arget/
+obj/
+
+# User-specific files
+.DS_Store
+Thumbs.db
+
+# Windows image file caches
+._*
+
+# Windows Installer files
+*.cab
+*.msi
+*.msm
+*.msp
+
+# JetBrains Rider
+.idea/
+
+# User-specific files
+.vscode/
+
+# Build results
+Build/
+Builds/
+
+# Uncomment if you have an 'Assets/Plugins' directory
+# Assets/Plugins/Android/*
+# Assets/Plugins/iOS/*
